@@ -1,40 +1,44 @@
-# opsd-io
+<a href="https://opsd.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://opsd.io/logo_white.svg">
+    <img src="https://opsd.io/logo_dark.svg" alt="OPSd" width="136" height="44">
+  </picture>
+</a>
 
-OPSd helps IT projects get from an idea to a working cloud environment faster.
+# Build your infrastructure. Keep the code.
 
-## What we build
+Describe your environment in YAML. OPSd generates Terraform or OpenTofu
+files you can review in Git, deploy in your cloud account and maintain
+with your team, even if you stop using OPSd.
 
-OPSd provides a structured starting point for deploying and operating Kubernetes-based environments across AWS, DigitalOcean, and Azure.
+[Configure a project](https://opsd.io/configure) · [Watch the demo](https://opsd.io/demo) · [Read the quickstart](https://opsd.io/docs/quickstart)
 
-The goal is more than creating a cluster. OPSd brings together the surrounding capabilities needed to run real workloads, connect applications to the infrastructure, and keep the environment useful as the project grows.
+## Start with DigitalOcean Kubernetes
 
-OPSd turns a supported scenario into a clear, repeatable workflow and infrastructure that remains understandable and under the team's control.
+Generate the code for a cluster and private network on your machine.
+See what changes when you add a managed database or scale the workers.
+You can inspect the code without a cloud account. Deploying it creates
+billable resources.
 
-## Get started
+DigitalOcean is the supported cloud today. See [cloud capabilities and limits](https://opsd.io/docs/digitalocean/cloud-providers#capabilities)
+before planning a deployment.
 
-- [Visit opsd.io](https://opsd.io/)
-- [Read the documentation](https://opsd.io/docs/)
-- [Follow the quickstart](https://opsd.io/docs/quickstart)
+## Explore the project
 
-## Contributing
+| Repository | What you can do |
+| --- | --- |
+| [OPSd CLI](https://github.com/opsd-io/opsd-cli) | Generate a project, compare changes and export the files. |
+| [DigitalOcean modules](https://github.com/opsd-io/modules-digitalocean) | Inspect the blueprint and the infrastructure modules it uses. |
+| [Kubernetes modules](https://github.com/opsd-io/modules-kubernetes) | Review GitOps, networking, monitoring and application charts. |
+| [asdf plugin](https://github.com/opsd-io/opsd-asdf) | Select a CLI release for a project. |
+| [Integration tests](https://github.com/opsd-io/integration-tests) | See which scenarios are tested and how to reproduce a local check. |
 
-See the [OPSd contribution guide](https://github.com/opsd-io/.github/blob/main/CONTRIBUTING.md) for the shared pull
-request, commit, testing, and release procedure.
+## Get help or contribute
 
-## Reporting issues
+For a bug, open an issue in the affected repository. Include the versions
+and steps to reproduce it. Remove credentials, tokens and private
+infrastructure details from any logs. See our [contribution guide](https://github.com/opsd-io/.github/blob/main/CONTRIBUTING.md)
+before opening a pull request.
 
-Found a problem? Please open an issue in the repository responsible for the affected component:
-
-- [opsd-asdf — Issues](https://github.com/opsd-io/opsd-asdf/issues)
-- [opsd-cli — Issues](https://github.com/opsd-io/opsd-cli/issues)
-- [modules-aws — Issues](https://github.com/opsd-io/modules-aws/issues)
-- [modules-digitalocean — Issues](https://github.com/opsd-io/modules-digitalocean/issues)
-- [modules-azure — Issues](https://github.com/opsd-io/modules-azure/issues)
-
-Include the affected project or repository, steps to reproduce the problem, and any relevant logs or command output. Do not include credentials, tokens, or private infrastructure details in an issue.
-
-## Ownership
-
-OPSd is designed to speed up the initial implementation without creating a permanent dependency on a hosted control plane. The resulting infrastructure remains inspectable, transferable, and under the team's control.
-
-For guided adoption, implementation, or operational support, visit [opsd.io](https://opsd.io/) or [zdt.io](https://zdt.io/).
+For help integrating an application, adapting OPSd to your workflow or
+training your team, [talk to the people behind OPSd](https://opsd.io/support).
